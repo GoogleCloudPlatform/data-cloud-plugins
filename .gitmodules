@@ -62,3 +62,7 @@
 	path = plugins/cloud-bigtable-ecosystem
 	url = https://github.com/GoogleCloudPlatform/cloud-bigtable-ecosystem.git
 	branch = v0.4.0
+[submodule "spannercg"]
+	path = plugins/spannercg
+	url = https://github.com/cloudspannerecosystem/spannercg.git
+	branch = v0.1.18
