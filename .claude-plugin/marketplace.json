@@ -153,6 +153,16 @@
         "ref": "v0.6.0"
       },
       "description": "Context Engineering Agent for generating and maintaining QueryData / Conversational Analytics API context sets (templates, facets, value searches) for natural language to SQL tasks. Works with AlloyDB, Cloud SQL for MySQL, Cloud SQL for PostgreSQL, and Spanner."
+    },
+    {
+      "name": "spannercg",
+      "source": {
+        "source": "git-subdir",
+        "url": "cloudspannerecosystem/spannercg",
+        "path": "plugin",
+        "ref": "v0.1.18"
+      },
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context."
     }
   ]
 }
