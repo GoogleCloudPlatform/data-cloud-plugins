@@ -125,7 +125,7 @@ These extensions package product-specific Skills and MCP servers for use in any 
 | **Looker** | https://github.com/GoogleCloudPlatform/looker-plugin | Connect to Looker. |
 | **Oracle Database** | https://github.com/GoogleCloudPlatform/oracledb-plugin | Connect, query, and interact with Oracle Databases and their data within Gemini CLI. |
 | **Spanner** | https://github.com/GoogleCloudPlatform/spanner-plugin | Connect and interact with Spanner data using natural language. |
-| **SpannerCG** | https://github.com/cloudspannerecosystem/spannercg | Shared code graph on Cloud Spanner: verbatim source, call paths, and blast radius in one call. |
+| **SpannerCG** | https://github.com/cloudspannerecosystem/spannercg | Spanner Code Graph empowers coding agents with enterprise codebase context. |
 
 
 ## 🧩 Model Context Protocol (MCP) Servers

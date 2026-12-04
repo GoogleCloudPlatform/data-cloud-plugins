@@ -162,7 +162,7 @@
         "path": "plugin",
         "ref": "v0.1.18"
       },
-      "description": "Shared code graph on Cloud Spanner: verbatim source, call paths, and blast radius in one call."
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context."
     }
   ]
 }
