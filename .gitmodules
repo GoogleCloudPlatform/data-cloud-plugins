@@ -45,7 +45,7 @@
 [submodule "bigquery-data-analytics"]
 	path = plugins/bigquery-data-analytics
 	url = https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin.git
-	branch = 0.2.5
+	branch = 0.3.0
 [submodule "dataproc"]
 	path = plugins/dataproc
 	url = https://github.com/GoogleCloudPlatform/dataproc-plugin.git

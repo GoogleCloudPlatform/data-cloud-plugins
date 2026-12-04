@@ -205,7 +205,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin.git",
-        "ref": "0.2.5"
+        "ref": "0.3.0"
       },
       "description": "Data Analytics skills for BigQuery.",
       "policy": {
